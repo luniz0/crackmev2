@@ -1,0 +1,13 @@
+C:\Users\Jawood\Desktop\crack\main.cpp;C:\Users\Jawood\Desktop\crack\crackme\x64\Release\main.obj
+C:\Users\Jawood\Desktop\crack\crypto\sha256.cpp;C:\Users\Jawood\Desktop\crack\crackme\x64\Release\sha256.obj
+C:\Users\Jawood\Desktop\crack\crypto\blake2b.cpp;C:\Users\Jawood\Desktop\crack\crackme\x64\Release\blake2b.obj
+C:\Users\Jawood\Desktop\crack\crypto\aead.cpp;C:\Users\Jawood\Desktop\crack\crackme\x64\Release\aead.obj
+C:\Users\Jawood\Desktop\crack\crypto\keyschedule.cpp;C:\Users\Jawood\Desktop\crack\crackme\x64\Release\keyschedule.obj
+C:\Users\Jawood\Desktop\crack\protection\string_splicer.cpp;C:\Users\Jawood\Desktop\crack\crackme\x64\Release\string_splicer.obj
+C:\Users\Jawood\Desktop\crack\protection\smc.cpp;C:\Users\Jawood\Desktop\crack\crackme\x64\Release\smc.obj
+C:\Users\Jawood\Desktop\crack\protection\nanomite.cpp;C:\Users\Jawood\Desktop\crack\crackme\x64\Release\nanomite.obj
+C:\Users\Jawood\Desktop\crack\protection\hwbp.cpp;C:\Users\Jawood\Desktop\crack\crackme\x64\Release\hwbp.obj
+C:\Users\Jawood\Desktop\crack\protection\simd_mix.cpp;C:\Users\Jawood\Desktop\crack\crackme\x64\Release\simd_mix.obj
+C:\Users\Jawood\Desktop\crack\protection\timing.cpp;C:\Users\Jawood\Desktop\crack\crackme\x64\Release\timing.obj
+C:\Users\Jawood\Desktop\crack\protection\halo_gate.cpp;C:\Users\Jawood\Desktop\crack\crackme\x64\Release\halo_gate.obj
+C:\Users\Jawood\Desktop\crack\vm\vm.cpp;C:\Users\Jawood\Desktop\crack\crackme\x64\Release\vm.obj
